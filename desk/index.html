@@ -145,7 +145,10 @@ import { matchesSearch, phoneKey } from '/servicetracker/assets/lib/search.js';
 
 /* The winter services /exec URL. One of the places listed in
    winter-quotes_26-27/CLAUDE.md §1 that must change together. */
-const WINTER_URL = 'https://script.google.com/macros/s/AKfycbxv8kqGKXU_4-9TytfWzdrv-QqqmyrYLxRwd8FDfA8b47sX3NlEBNDlIwIHRuQObZbL9w/exec';
+/* Since Dec 2026: the fast front on Quest's server, in front of that same /exec (repeat reads from a cache,
+   writes passed straight through). To go back, swap these two lines. */
+const WINTER_URL = 'https://apps.qws.boats/winter/exec';
+// const WINTER_URL = 'https://script.google.com/macros/s/AKfycbxv8kqGKXU_4-9TytfWzdrv-QqqmyrYLxRwd8FDfA8b47sX3NlEBNDlIwIHRuQObZbL9w/exec';
 const WINTER_CONSOLE = '/winter-quotes_26-27/admin/';
 const TRACKER_PORTAL = '/servicetracker/admin/';
 const LAST_KEY = 'desk_last';
